@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="titulo">texto original</h1>
+    <button onclick="mudarTexto()">mudar testo</button>
+    <button onclick= "mudarCor('pink')">Rosa</button>
+    <script>
+        function mudarTexto(){
+            const texto = document.getElementById("titulo");
+            texto.textContent = "Texto alterado";
+
+        }
+        function mudarCor(cor){
+            const texto =document.getElementById("titulo");
+            texto.style.backgroundColor = cor;
+        }
+    </script>
+</body>
+</html>
